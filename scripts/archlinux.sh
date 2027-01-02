@@ -1,4 +1,5 @@
 #!/bin/sh
 set -e
-pacman -Sy --noconfirm --needed --disable-sandbox ca-certificates-utils git
+pacman -Syu --noconfirm --needed --disable-sandbox ca-certificates-utils git
+rm -rf /var/cache/pacman/pkg/*
 update-ca-trust
